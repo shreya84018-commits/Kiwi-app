@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="app">
+
+<h1>🍀 Kiwi Planner</h1>
+
+<p>Small steps every day lead to big results 🌸</p>
+
+<button onclick="darkMode()">🌙 Dark Mode</button>
+
+<br><br>
+
+<input id="task" placeholder="Enter study task">
+
+<button onclick="addTask()">➕ Add Task</button>
+
+<h3>📅 Daily Timetable</h3>
+
+<textarea
+id="timetable"
+placeholder="7 AM - Physics&#10;9 AM - Chemistry&#10;2 PM - Biology">
+</textarea>
+
+<p>Progress</p>
+
+<progress id="progress" value="0" max="100"></progress>
+
+<p id="counter">Tasks: 0</p>
+
+<ul id="list"></ul>
+
+<h3>🍅 Pomodoro Timer</h3>
+
+<h2 id="timer">25:00</h2>
+
+<button onclick="startTimer()">▶ Start Study Session</button>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
